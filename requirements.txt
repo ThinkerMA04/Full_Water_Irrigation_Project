@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+joblib
+scikit-learn==1.9.0
+pandas
+numpy==2.5.3
+scipy==1.18.1
+SQLAlchemy
+psycopg[binary]

@@ -1,0 +1,91 @@
+/* Container styling */
+.features-section {
+    padding: 3rem 1.5rem;
+    max-width: 1000px;
+    /* Constrains width to keep grid centered and aligned */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main Features Title */
+.features-title {
+    text-align: center;
+    color: #116530;
+    /* Dark Green */
+    font-size: 3rem;
+    /* Larger Title */
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+}
+
+/* Grid Layout: Exactly 2 Columns (1, 2 on top row; 3, 4 on bottom row) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Forces 2x2 grid structure */
+    gap: 2rem;
+    width: 100%;
+    justify-content: center;
+}
+
+/* Base Card Styling */
+.feature-card {
+    background-color: #ffffff;
+    /* White background */
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    /* Larger padding for bigger boxes */
+    min-height: 220px;
+    /* Ensures spacious card height */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25 ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Heading (Item Titles) */
+.feature-card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #0b4f26;
+    /* Dark Green */
+    font-size: 1.75rem;
+    /* Larger Heading */
+    font-weight: 600;
+}
+
+/* Card Body Text */
+.feature-card p {
+    margin: 0;
+    color: #2e7d32;
+    /* Light/Medium Green */
+    font-size: 1.2rem;
+    /* Larger Body Text */
+    line-height: 1.6;
+}
+
+/* Orange Accent Border */
+.feature-card.border-orange {
+    border: 2px solid #ff7b00;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+        /* Stacks vertically on mobile screens */
+    }
+
+    .features-title {
+        font-size: 2.2rem;
+    }
+}
